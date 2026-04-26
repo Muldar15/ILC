@@ -2,6 +2,7 @@
     --dark: #262626;
     --blue: #273895;
 }
+
 * {
   margin: 0;
   padding: 0;
@@ -90,7 +91,8 @@ color: #777;
 
 body {
   background: #F4F7FA;
-}
+  font-family: 'Montserrat'; 
+  }
 
 .hero {
   padding: 60px 20px;
@@ -216,26 +218,243 @@ body {
 .features { 
   display: flex;
   gap: 32px;
-  padding: 32px 48px;
+  padding: 22px 15px;
   background-color: white;
   border-radius: 10px;
+  align-items: stretch;
+  max-width: 712px;
+  
 }
  
 .features-wraper {
   display: flex;
   justify-content: end;
+
 }
 
 .feature-item {
-  max-width: 500px;
+  max-width: 224px;
+  width: 100%;
   display: flex;
-  justify-content: end;
   flex-direction: column;
   align-items: start;
   gap: 8px;
+  flex: 1;
+  height: 100%;
+}
+
+.feature-item p {
+  font-family: 'Montserrat'; 
+  font-weight: 500;
+  color: #303030;
+  line-height: 1.4;
+}
+
+.paper {
+  display: flex;
+  gap: 16px;
+}
+.paper-item{
+  width: 100%;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  margin-top: 38px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  padding: 32px;
+}
+
+.paper-item span{
+  line-height: 1.5;
+}
+
+.feature-razor {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+}
+.razor {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  /* margin: 0 auto; */
+  margin-top: 76px;
+}
+
+.razor-item{
+  width: 100%;
+  /* max-width: 1062px; */
+  max-height: 299px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
+  margin-top: 54px;
+  display: flex;
+  gap: 16px;
+  padding: 32px;
+  align-items: center;
+  justify-content: center;
+}
+
+.razor-item img {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.razor-item__content h3 {
+  margin-bottom: 0 0 4px;
+  font-family: 'Montserrat'; 
+  font-size: 16px;
+}
+
+.razor-item__content {
+  max-width: 515px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+ 
+.razor-item__content p {
+   max-width: 500%; 
+  font-size: 14px;
+  line-height: 2.0;
+  margin: 0;
+  /* font-family: 'Montserrat';  */
+  font-family: 'Montserrat'; 
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #555; 
+}
+
+.features-paper{
+  margin-top: 48px;
+}
+
+.features-paper__text {
+  text-align:center;
+}
+
+span{
+  font-family: 'Montserrat'; 
+  font-weight: 400;
+}
+h3{
+    font-family: 'Montserrat';
+    font-weight: 700;
+}
+
+.features-fone {
+  position: relative;
+  background-image: url('/images/image\ 30.jpg');
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: 144px;
+}
+
+.fone h3{
+ color: #FFFFFF;
+ font-family: 'Montserrat';
+ font-weight: 700;
+ display: flex;
+ font-size: 32px;
+ margin-bottom: 16px;
+}
+
+.fone p {
+  color: #E9E9E9;
+  font-family: 'Montserrat';
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.fone{ 
+  padding-top: 88px;
+}
+  
+.fone-img {
+  position: absolute;
+  top: 36px;
+  left: 156px;
+}
+
+.momores {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.momores__container {
+  width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  gap: 24px;
+}
+
+.feature-card {
+  width: 236px;
+  height: 342px;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  padding: 24px 20px;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.feature-card__icon {
+  width: 58px;
+  height: 58px;
+
+  margin-bottom: 20px;
+
+  border-radius: 50%;
+}
+
+.feature-card h3 {
+ color: #404040;
+ font-family: 'Montserrat';
+ font-weight: 600;
+ size: 16px;
+}
+
+.feature-card p{
+padding: 5px;
+margin-top: 16px;
+color: #404040;
+font-family: 'Montserrat';
+ font-weight: 400;
+ size: 14px;
+ line-height: 1.5;
+}
+
+.feature-card__title {
+  font-size: 16px;
+  line-height: 20px;
+  color: #404040;
+
+  margin: 0 0 12px 0;
+  font-weight: 400;
+}
+
+.feature-card__text {
+  font-size: 14px;
+  line-height: 21px;
+  color: #404040;
+
+  margin: 0;
 }
 
 .footer {
+  margin-top: 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
